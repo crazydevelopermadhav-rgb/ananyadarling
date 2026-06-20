@@ -1,0 +1,341 @@
+# Prompt for Replit
+
+Create a highly creative, funny, personal, and memorable birthday website for a girl I've been talking to for about a month. We are interested in each other, but this is NOT a love confession website, NOT a proposal website, and NOT an overly romantic website.
+
+The tone should feel:
+
+* Clever
+* Playful
+* Self-aware
+* Slightly teasing
+* Funny
+* Thoughtful
+* Genuine
+
+Avoid:
+
+* Generic birthday wishes
+* Generic love quotes
+* Cringe romantic lines
+* Excessive hearts
+* Overly emotional speeches
+* "You are the most beautiful girl in the world" type content
+* Anything that creates pressure
+
+The website should feel like:
+
+"Someone spent time making this because they thought it would make me smile."
+
+NOT:
+
+"Someone is desperately trying to impress me."
+
+---
+
+LANDING PAGE
+
+Black screen.
+
+Text appears:
+
+"Hi."
+
+Pause.
+
+"Before you continue..."
+
+Pause.
+
+"I was going to buy you a normal birthday gift."
+
+Pause.
+
+"But then I remembered I have software developer problems."
+
+Button:
+
+"Proceed"
+
+---
+
+SECTION 1
+
+Display:
+
+"Happy Birthday."
+
+Pause.
+
+"No, wait."
+
+Pause.
+
+"That sounded too normal."
+
+Pause.
+
+"Happy Birthday to the only person who somehow convinced someone to build an entire website instead of sending a WhatsApp message."
+
+Button:
+
+"Continue"
+
+---
+
+SECTION 2
+
+FAKE INVESTIGATION REPORT
+
+Create a classified government file.
+
+Title:
+
+Birthday Girl Investigation Report
+
+Status:
+Under Observation
+
+Charges:
+
+* Being suspiciously nice
+* Causing unnecessary smiling
+* Receiving too many birthday wishes today
+* Existing
+
+Verdict:
+
+Further investigation required.
+
+Stamp:
+
+"Highly Dangerous (in a good way)"
+
+---
+
+SECTION 3
+
+THE MONTH REVIEW
+
+Title:
+
+"What Have We Learned In One Month?"
+
+Show funny cards.
+
+Examples:
+
+Fact #1
+
+You have survived approximately one month of conversations with me.
+
+Achievement unlocked.
+
+Fact #2
+
+You still reply.
+
+Scientists are investigating.
+
+Fact #3
+
+You haven't blocked me.
+
+Unexpected but appreciated.
+
+Fact #4
+
+You made today's website possible by existing.
+
+Fact #5
+
+I clearly had too much free time.
+
+---
+
+SECTION 4
+
+THE BUTTON TEST
+
+Question:
+
+"Would you like to continue?"
+
+Buttons:
+
+YES
+
+NO
+
+If NO clicked:
+
+First click:
+"Interesting choice."
+
+Second click:
+"Let's pretend that didn't happen."
+
+Third click:
+NO button disappears.
+
+Message:
+
+"Democracy has been temporarily suspended."
+
+YES remains.
+
+---
+
+SECTION 5
+
+PERSONAL BIRTHDAY WISH
+
+Show my image holding the birthday card.
+
+Before revealing image:
+
+Text:
+
+"Someone wanted to wish you personally."
+
+Pause.
+
+Reveal image.
+
+Then:
+
+"I tried to look serious."
+
+"I failed."
+
+---
+
+SECTION 6
+
+SPECIAL WISHES
+
+Display photos and videos of underprivileged children wishing her.
+
+Introduction text:
+
+"A birthday wish from me was expected."
+
+"But I thought your birthday should create a few more smiles too."
+
+Show photos and videos elegantly.
+
+Keep this section simple and meaningful.
+
+---
+
+SECTION 7
+
+THINGS I'VE NOTICED
+
+Avoid compliments.
+
+Use observations.
+
+Examples:
+
+* You somehow make conversations longer than planned.
+* You have very strong opinions about random things.
+* You always find something unexpected to talk about.
+* You are probably smiling while reading at least one of these.
+* You definitely tried clicking the NO button.
+
+Make these editable so I can customize them.
+
+---
+
+SECTION 8
+
+GUESS WHO MADE THIS
+
+Display blurred image.
+
+Question:
+
+"Who spent hours making this?"
+
+Options:
+
+A) A professional agency
+
+B) A team of developers
+
+C) Someone with questionable time management skills
+
+Reveal answer:
+
+C
+
+Obviously.
+
+---
+
+SECTION 9
+
+FINAL MESSAGE
+
+Dark background.
+
+Simple typography.
+
+No confetti.
+
+No fireworks.
+
+No emotional speech.
+
+Display:
+
+"Anyway..."
+
+Pause.
+
+"I hope today was a good day."
+
+Pause.
+
+"I hope you laughed at least once."
+
+Pause.
+
+"And if this website made your birthday even 1% better..."
+
+Pause.
+
+"Then the developer responsible for this project considers it a success."
+
+Pause.
+
+Display:
+
+"HAPPY BIRTHDAY"
+
+Then her name.
+
+Small text below:
+
+"Please do not expect this level of productivity regularly."
+
+FINAL BUTTON:
+
+"Replay The Nonsense"
+
+---
+
+DESIGN REQUIREMENTS
+
+* Mobile-first
+* Desktop responsive
+* Clean modern UI
+* Smooth animations
+* Minimalistic
+* Premium feel
+* Funny but classy
+* No cringe
+* No excessive romantic elements
+* No pressure
+* Focus on personality and humor
+* Make it feel handmade and specific rather than a generic birthday template.
