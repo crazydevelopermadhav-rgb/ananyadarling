@@ -41,9 +41,8 @@ export default function Chapter10({ onReset }: { onNext: () => void, onReset: ()
               HAPPY BIRTHDAY
             </h1>
             
-            {/* EDIT: Replace with her name */}
             <h2 className="text-3xl md:text-4xl font-serif italic text-foreground/80">
-              [Name]
+              Ananya
             </h2>
             
             <motion.p 

@@ -2,7 +2,6 @@ import React, { useState } from "react";
 import { motion } from "framer-motion";
 import { Typewriter } from "../typewriter";
 import { Button } from "@/components/ui/button";
-import { User } from "lucide-react";
 
 export default function Chapter6({ onNext }: { onNext: () => void }) {
   const [step, setStep] = useState(0); // 0: text1, 1: image+caption, 2: button
@@ -44,14 +43,12 @@ export default function Chapter6({ onNext }: { onNext: () => void }) {
         >
           {step >= 1 && (
             <div className="bg-[#e8e4db] p-4 pb-12 rounded-sm shadow-2xl relative rotate-1">
-              {/* REPLACE: swap src with real photo URL */}
-              <div className="aspect-[4/5] bg-neutral-800 w-full rounded-sm flex flex-col items-center justify-center shadow-inner overflow-hidden relative">
-                {/* Placeholder content */}
-                <div className="absolute inset-0 bg-neutral-900 opacity-50"></div>
-                <User size={120} className="text-neutral-700 mb-4 z-10" />
-                <div className="bg-white/10 px-6 py-3 rounded text-center backdrop-blur-sm z-10 border border-white/20">
-                  <p className="font-serif text-2xl text-white">Happy Birthday 🎂</p>
-                </div>
+              <div className="aspect-[4/5] bg-neutral-800 w-full rounded-sm overflow-hidden shadow-inner">
+                <img
+                  src="/media/personal_wish.jpg"
+                  alt="Birthday wish"
+                  className="w-full h-full object-cover"
+                />
               </div>
               
               <div className="absolute bottom-4 left-0 right-0 text-center text-neutral-800 font-serif italic text-lg opacity-80">
