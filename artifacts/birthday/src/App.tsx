@@ -3,9 +3,6 @@ import { AnimatePresence } from "framer-motion";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
-import { Volume2, VolumeX } from "lucide-react";
-import { motion } from "framer-motion";
-import { useAmbientMusic } from "./hooks/useAmbientMusic";
 
 import Chapter1 from "./components/chapters/Chapter1";
 import Chapter2 from "./components/chapters/Chapter2";
@@ -28,7 +25,6 @@ const CHAPTERS = [
 
 function BirthdayApp() {
   const [currentChapter, setCurrentChapter] = useState(0);
-  const { isMuted, toggleMute } = useAmbientMusic();
 
   const nextChapter = useCallback(() => {
     if (currentChapter < CHAPTERS.length - 1) setCurrentChapter((p) => p + 1);
@@ -70,19 +66,6 @@ function BirthdayApp() {
       <AnimatePresence mode="wait">
         <CurrentComponent key={currentChapter} onNext={nextChapter} onReset={() => goToChapter(0)} />
       </AnimatePresence>
-
-      {/* Mute toggle */}
-      <motion.button
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ delay: 2.5, duration: 1.2 }}
-        onClick={toggleMute}
-        data-testid="button-mute-toggle"
-        className="absolute top-4 right-4 z-50 w-9 h-9 rounded-full flex items-center justify-center border border-primary/20 bg-background/60 backdrop-blur-sm text-muted-foreground hover:text-primary hover:border-primary/50 transition-all duration-300"
-        title={isMuted ? "Unmute music" : "Mute music"}
-      >
-        {isMuted ? <VolumeX size={15} /> : <Volume2 size={15} />}
-      </motion.button>
 
       {/* Chapter dots */}
       <div className="absolute bottom-6 left-0 right-0 flex justify-center gap-2 z-50 pointer-events-none">
